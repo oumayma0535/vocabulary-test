@@ -1,0 +1,186 @@
+/* ===== Reset بسيط ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== الخطوط العامة ===== */
+body {
+    font-family: 'Glacial Indifference', 'Alice', serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== Header ===== */
+.main-header {
+    background-color: #1f2937;
+    color: #fff;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.main-nav .nav-link {
+    color: #d1d5db;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.main-nav .nav-link:hover,
+.main-nav .nav-link.active {
+    color: #ffffff;
+    border-bottom: 2px solid #3b82f6;
+}
+
+/* ===== Main content ===== */
+.page-content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ===== Hero Section ===== */
+.hero-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero-quote {
+    font-family: 'Alice', serif;
+    font-size: 26px;
+    color: #1f2937;
+}
+
+/* ===== Info Panels ===== */
+.info-panel {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+.info-panel p {
+    margin-bottom: 15px;
+}
+
+.info-panel ul {
+    margin: 15px 0 20px 20px;
+}
+
+.info-panel li {
+    margin-bottom: 8px;
+}
+
+/* ===== Ready text ===== */
+.ready-text {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* ===== Buttons ===== */
+.primary-button,
+#next-btn,
+.option-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Start / Next */
+.primary-button,
+#next-btn {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.primary-button:hover,
+#next-btn:hover {
+    background-color: #2563eb;
+}
+
+/* Disabled */
+#next-btn:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+/* ===== Options ===== */
+.option-btn {
+    background-color: #f1f5f9;
+    color: #1f2937;
+    border: 1px solid #e5e7eb;
+}
+
+.option-btn:hover {
+    background-color: #e0e7ff;
+}
+
+/* Selected option */
+.option-btn.selected {
+    background-color: #c7d2fe;
+    border-color: #3b82f6;
+    font-weight: bold;
+}
+
+/* ===== Question ===== */
+#question-word {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+/* ===== Progress ===== */
+#progress {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* ===== Result screen ===== */
+.result-container {
+    text-align: center;
+    padding: 40px;
+}
+
+.result-container h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.result-container p {
+    font-size: 18px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .main-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-quote {
+        font-size: 22px;
+    }
+
+    .page-content {
+        margin: 20px auto;
+    }
+}
